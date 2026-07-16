@@ -2,6 +2,11 @@
 
 # Compass VPN Agent
 
+> **Pinned custom fork:** This branch is based on upstream commit
+> [`49e89f4`](https://github.com/compassvpn/agent/commit/49e89f432040ad2515ee81ecd6cb120e9ee1b461)
+> from July 7, 2026 and includes the custom global routing blocks for direct
+> connections. It intentionally does not follow later CompassVPN changes.
+
 A self-contained, Dockerized [Xray](https://github.com/XTLS/Xray-core) VPN node. You
 provision the whole host with one command, and it ships its metrics back to your
 manager's Grafana.
@@ -20,7 +25,7 @@ Full requirements are [on the website](https://www.compassvpn.org/installation/#
 
 ```bash
 # 1. Get the code
-git clone https://github.com/compassvpn/agent.git
+git clone --branch agent/pinned-2026-07-07-custom-rules --single-branch https://github.com/aminanvary/agent.git
 cd agent
 
 # 2. Configure it
